@@ -1,6 +1,15 @@
 {
-  "kode": 8,
-  "nama": "6.2",
-  "isi": [],
-  "unduh": "https://github.com/bukupipo/bukupipo.github.io/releases/download/v6.2/Buku-Pipo-6.2.apk"
+  "kode": 9,
+  "nama": "6.3",
+  "isi": [
+    [
+      "Umur yang disarankan di tiap buku",
+      "Suggested ages on every book"
+    ],
+    [
+      "Rencana tiga buku berikutnya",
+      "A peek at the next three books"
+    ]
+  ],
+  "unduh": "https://github.com/bukupipo/bukupipo.github.io/releases/download/v6.3/Buku-Pipo-6.3.apk"
 }
