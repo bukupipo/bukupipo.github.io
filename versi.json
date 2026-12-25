@@ -1,7 +1,11 @@
 {
-  "kode": 12,
-  "nama": "8.1",
+  "kode": 14,
+  "nama": "8.3",
   "isi": [
+    [
+      "Kode coba: buka semua buku gratis selama 14 hari",
+      "Trial code: open every book free for 14 days"
+    ],
     [
       "Belajar sambil menyeret dan menyusun: isi nampan, kotak, keranjang, dan Gembul si tas",
       "Drag and sort to learn: fill trays, boxes, baskets and Gembul the bag"
@@ -19,5 +23,5 @@
       "Book 4: Pipo's Number Market, numbers 0 to 20"
     ]
   ],
-  "unduh": "https://github.com/bukupipo/bukupipo.github.io/releases/download/v8.1/Buku-Pipo-8.1.apk"
+  "unduh": "https://github.com/bukupipo/bukupipo.github.io/releases/download/v8.3/Buku-Pipo-8.3.apk"
 }
