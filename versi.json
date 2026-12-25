@@ -1,7 +1,11 @@
 {
-  "kode": 14,
-  "nama": "8.3",
+  "kode": 15,
+  "nama": "9.0",
   "isi": [
+    [
+      "Buku 5: Rahasia Dasar Laut, 30 hewan laut dan suara dari palung gelap",
+      "Book 5: Secrets of the Deep Sea, 30 sea animals and a voice from the dark"
+    ],
     [
       "Kode coba: buka semua buku gratis selama 14 hari",
       "Trial code: open every book free for 14 days"
@@ -11,17 +15,13 @@
       "Drag and sort to learn: fill trays, boxes, baskets and Gembul the bag"
     ],
     [
-      "Ruang belajar baru: berhitung, membaca, sains, dan robot, 19 topik untuk usia 3 sampai 6 tahun",
-      "New learning room: maths, reading, science and robots, 19 topics for ages 3 to 6"
+      "Ruang belajar baru: berhitung, membaca, sains, dan mencari jalan, 19 topik untuk usia 3 sampai 6 tahun",
+      "New learning room: maths, reading, science and finding the way, 19 topics for ages 3 to 6"
     ],
     [
       "Laporan belajar anak di halaman orang tua",
       "Learning report on the parents' page"
-    ],
-    [
-      "Buku 4: Pasar Angka Pipo, angka 0 sampai 20",
-      "Book 4: Pipo's Number Market, numbers 0 to 20"
     ]
   ],
-  "unduh": "https://github.com/bukupipo/bukupipo.github.io/releases/download/v8.3/Buku-Pipo-8.3.apk"
+  "unduh": "https://github.com/bukupipo/bukupipo.github.io/releases/download/v9.0/Buku-Pipo-9.0.apk"
 }
