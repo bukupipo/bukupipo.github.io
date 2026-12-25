@@ -1,15 +1,23 @@
 {
-  "kode": 9,
-  "nama": "6.3",
+  "kode": 12,
+  "nama": "8.1",
   "isi": [
     [
-      "Umur yang disarankan di tiap buku",
-      "Suggested ages on every book"
+      "Belajar sambil menyeret dan menyusun: isi nampan, kotak, keranjang, dan Gembul si tas",
+      "Drag and sort to learn: fill trays, boxes, baskets and Gembul the bag"
     ],
     [
-      "Rencana tiga buku berikutnya",
-      "A peek at the next three books"
+      "Ruang belajar baru: berhitung, membaca, sains, dan robot, 19 topik untuk usia 3 sampai 6 tahun",
+      "New learning room: maths, reading, science and robots, 19 topics for ages 3 to 6"
+    ],
+    [
+      "Laporan belajar anak di halaman orang tua",
+      "Learning report on the parents' page"
+    ],
+    [
+      "Buku 4: Pasar Angka Pipo, angka 0 sampai 20",
+      "Book 4: Pipo's Number Market, numbers 0 to 20"
     ]
   ],
-  "unduh": "https://github.com/bukupipo/bukupipo.github.io/releases/download/v6.3/Buku-Pipo-6.3.apk"
+  "unduh": "https://github.com/bukupipo/bukupipo.github.io/releases/download/v8.1/Buku-Pipo-8.1.apk"
 }
