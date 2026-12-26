@@ -1,27 +1,39 @@
 {
-  "kode": 15,
-  "nama": "9.0",
+  "kode": 17,
+  "nama": "10.0",
   "isi": [
+    [
+      "Buku 6: Zaman Dinosaurus, 30 hewan purba dan cerita yang jalannya kamu pilih",
+      "Book 6: The Age of Dinosaurs, 30 prehistoric animals and a story where you choose the way"
+    ],
+    [
+      "Gali Dinosaurus: gosok pasir, susun tulangnya, lalu dia hidup",
+      "Dino Dig: brush the sand, build the bones, and it comes alive"
+    ],
+    [
+      "Detektif Tubuhku: ikuti perjalanan makanan, napas, dan jantung di dalam badan",
+      "Body Detective: follow food, breath and heartbeat inside the body"
+    ],
+    [
+      "Dunia bebas di tiap buku: susun hewan, benda, tempat, dan cuaca sendiri",
+      "Free play in every book: build your own scene with animals, things, places and weather"
+    ],
+    [
+      "Misi tiga tingkat untuk 120 hewan, dengan empat permainan baru",
+      "Three mission levels for 120 animals, with four new games"
+    ],
+    [
+      "Tebak-tebakan baru: intip dari dekat dan cari pasangan",
+      "New guessing games: look up close and find the pairs"
+    ],
     [
       "Buku 5: Rahasia Dasar Laut, 30 hewan laut dan suara dari palung gelap",
       "Book 5: Secrets of the Deep Sea, 30 sea animals and a voice from the dark"
     ],
     [
-      "Kode coba: buka semua buku gratis selama 14 hari",
-      "Trial code: open every book free for 14 days"
-    ],
-    [
-      "Belajar sambil menyeret dan menyusun: isi nampan, kotak, keranjang, dan Gembul si tas",
-      "Drag and sort to learn: fill trays, boxes, baskets and Gembul the bag"
-    ],
-    [
-      "Ruang belajar baru: berhitung, membaca, sains, dan mencari jalan, 19 topik untuk usia 3 sampai 6 tahun",
-      "New learning room: maths, reading, science and finding the way, 19 topics for ages 3 to 6"
-    ],
-    [
-      "Laporan belajar anak di halaman orang tua",
-      "Learning report on the parents' page"
+      "Suara beberapa kata diperbaiki, misalnya payung dan roket",
+      "Fixed how some words sound"
     ]
   ],
-  "unduh": "https://github.com/bukupipo/bukupipo.github.io/releases/download/v9.0/Buku-Pipo-9.0.apk"
+  "unduh": "https://github.com/bukupipo/bukupipo.github.io/releases/download/v10.0/Buku-Pipo-10.0.apk"
 }
