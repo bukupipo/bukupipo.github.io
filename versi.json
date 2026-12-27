@@ -1,7 +1,11 @@
 {
-  "kode": 17,
-  "nama": "10.0",
+  "kode": 18,
+  "nama": "10.1",
   "isi": [
+    [
+      "Petualangan Pipo: lari, lompat, dan naik dinosaurus untuk mencari lima bayi yang tersesat",
+      "Pipo's Adventure: run, jump and ride dinosaurs to find five lost babies"
+    ],
     [
       "Buku 6: Zaman Dinosaurus, 30 hewan purba dan cerita yang jalannya kamu pilih",
       "Book 6: The Age of Dinosaurs, 30 prehistoric animals and a story where you choose the way"
@@ -35,5 +39,5 @@
       "Fixed how some words sound"
     ]
   ],
-  "unduh": "https://github.com/bukupipo/bukupipo.github.io/releases/download/v10.0/Buku-Pipo-10.0.apk"
+  "unduh": "https://github.com/bukupipo/bukupipo.github.io/releases/download/v10.1/Buku-Pipo-10.1.apk"
 }
