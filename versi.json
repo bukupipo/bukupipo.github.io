@@ -1,7 +1,15 @@
 {
-  "kode": 18,
-  "nama": "10.1",
+  "kode": 19,
+  "nama": "10.2",
   "isi": [
+    [
+      "Kota Pipo: buka kedai es krim dan salon, lalu simpan fotonya di album",
+      "Pipo Town: run an ice cream shop and a salon, then keep the photos in an album"
+    ],
+    [
+      "Rumah Bayi Dino: suapi, mandikan, petak umpet, meriam, menari, dan tidurkan lima bayi dinosaurus",
+      "Baby Dino House: feed, wash, hide and seek, cannon, dance and bedtime with five baby dinosaurs"
+    ],
     [
       "Petualangan Pipo: lari, lompat, dan naik dinosaurus untuk mencari lima bayi yang tersesat",
       "Pipo's Adventure: run, jump and ride dinosaurs to find five lost babies"
@@ -39,5 +47,5 @@
       "Fixed how some words sound"
     ]
   ],
-  "unduh": "https://github.com/bukupipo/bukupipo.github.io/releases/download/v10.1/Buku-Pipo-10.1.apk"
+  "unduh": "https://github.com/bukupipo/bukupipo.github.io/releases/download/v10.2/Buku-Pipo-10.2.apk"
 }
